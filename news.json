@@ -1,24 +1,60 @@
 {
-  "fetched_at": 1796528858.4723113,
+  "fetched_at": 1796553120.189385,
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
     {
-      "date": "2026-12-04T08:30:00-05:00",
+      "date": "2026-12-09T14:00:00-05:00",
       "country": "USD",
       "impact": "High",
-      "title": "Average Hourly Earnings m/m"
+      "title": "Federal Funds Rate"
     },
     {
-      "date": "2026-12-04T08:30:00-05:00",
+      "date": "2026-12-09T14:00:00-05:00",
       "country": "USD",
       "impact": "High",
-      "title": "Non-Farm Employment Change"
+      "title": "FOMC Economic Projections"
     },
     {
-      "date": "2026-12-04T08:30:00-05:00",
+      "date": "2026-12-09T14:00:00-05:00",
       "country": "USD",
       "impact": "High",
-      "title": "Unemployment Rate"
+      "title": "FOMC Statement"
+    },
+    {
+      "date": "2026-12-09T14:30:00-05:00",
+      "country": "USD",
+      "impact": "High",
+      "title": "FOMC Press Conference"
+    },
+    {
+      "date": "2026-12-10T08:30:00-05:00",
+      "country": "USD",
+      "impact": "High",
+      "title": "Core CPI m/m"
+    },
+    {
+      "date": "2026-12-10T08:30:00-05:00",
+      "country": "USD",
+      "impact": "High",
+      "title": "Core CPI y/y"
+    },
+    {
+      "date": "2026-12-10T08:30:00-05:00",
+      "country": "USD",
+      "impact": "High",
+      "title": "CPI m/m"
+    },
+    {
+      "date": "2026-12-10T08:30:00-05:00",
+      "country": "USD",
+      "impact": "High",
+      "title": "CPI y/y"
+    },
+    {
+      "date": "2026-12-11T14:00:00-05:00",
+      "country": "USD",
+      "impact": "Medium",
+      "title": "FOMC Member Waller Speaks"
     }
   ]
 }
