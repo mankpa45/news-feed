@@ -1,60 +1,36 @@
 {
-  "fetched_at": 1797119315.1583157,
+  "fetched_at": 1797151381.1677034,
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
     {
-      "date": "2026-12-09T14:00:00-05:00",
+      "date": "2026-12-15T08:30:00-05:00",
       "country": "USD",
       "impact": "High",
-      "title": "Federal Funds Rate"
+      "title": "Core PPI m/m"
     },
     {
-      "date": "2026-12-09T14:00:00-05:00",
+      "date": "2026-12-15T08:30:00-05:00",
       "country": "USD",
       "impact": "High",
-      "title": "FOMC Economic Projections"
+      "title": "PPI m/m"
     },
     {
-      "date": "2026-12-09T14:00:00-05:00",
+      "date": "2026-12-15T13:15:00-05:00",
+      "country": "USD",
+      "impact": "Low",
+      "title": "FOMC Member Williams Speaks"
+    },
+    {
+      "date": "2026-12-16T08:30:00-05:00",
       "country": "USD",
       "impact": "High",
-      "title": "FOMC Statement"
+      "title": "Core Retail Sales m/m"
     },
     {
-      "date": "2026-12-09T14:30:00-05:00",
+      "date": "2026-12-16T08:30:00-05:00",
       "country": "USD",
       "impact": "High",
-      "title": "FOMC Press Conference"
-    },
-    {
-      "date": "2026-12-10T08:30:00-05:00",
-      "country": "USD",
-      "impact": "High",
-      "title": "Core CPI m/m"
-    },
-    {
-      "date": "2026-12-10T08:30:00-05:00",
-      "country": "USD",
-      "impact": "High",
-      "title": "Core CPI y/y"
-    },
-    {
-      "date": "2026-12-10T08:30:00-05:00",
-      "country": "USD",
-      "impact": "High",
-      "title": "CPI m/m"
-    },
-    {
-      "date": "2026-12-10T08:30:00-05:00",
-      "country": "USD",
-      "impact": "High",
-      "title": "CPI y/y"
-    },
-    {
-      "date": "2026-12-11T14:00:00-05:00",
-      "country": "USD",
-      "impact": "Medium",
-      "title": "FOMC Member Waller Speaks"
+      "title": "Retail Sales m/m"
     }
   ]
 }
